@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GameEngine/NapoleonEngine/NapoleonEngine.vcxproj" />
+  <Project Path="PixelSimulation/PixelSimulation.vcxproj" />
+</Solution>
