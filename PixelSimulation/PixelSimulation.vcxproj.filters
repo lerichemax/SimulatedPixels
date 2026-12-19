@@ -21,7 +21,10 @@
     <ClCompile Include="PixelsScene.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Systems\PixelSystem.cpp">
+    <ClCompile Include="Components\GridComponent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Systems\GridSystem.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -29,10 +32,10 @@
     <ClInclude Include="PixelsScene.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Components\PixelComponent.h">
+    <ClInclude Include="Components\GridComponent.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Systems\PixelSystem.h">
+    <ClInclude Include="Systems\GridSystem.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

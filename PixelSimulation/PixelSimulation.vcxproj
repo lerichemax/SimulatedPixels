@@ -150,14 +150,15 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Components\GridComponent.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="PixelsScene.cpp" />
-    <ClCompile Include="Systems\PixelSystem.cpp" />
+    <ClCompile Include="Systems\GridSystem.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Components\PixelComponent.h" />
+    <ClInclude Include="Components\GridComponent.h" />
     <ClInclude Include="PixelsScene.h" />
-    <ClInclude Include="Systems\PixelSystem.h" />
+    <ClInclude Include="Systems\GridSystem.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
